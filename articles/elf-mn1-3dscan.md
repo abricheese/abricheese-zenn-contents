@@ -3,7 +3,7 @@ title: "ELF-MN1を3Dスキャンする方法"
 emoji: "📱"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["ELFMN1", "空間再現ディスプレイ", "3Dスキャン", "Scaniverse", "Unity"]
-published: false
+published: true
 ---
 
 # はじめに
@@ -14,7 +14,7 @@ https://adventar.org/calendars/13448
 ELF-MN1の画面から飛び出す映像を、3Dスキャンしてみました。
 実機がない方にも、どのくらい立体的に見えるかが伝わります。
 
-（ELF-MN1のスキャン動画の投稿）
+https://x.com/abricheese/status/2138651198119137457
 
 きっかけは、私のXで今までで一番伸びた投稿が、ELF-SR2の3Dスキャンだったことです。
 ELF-MN1も、発売されたらスキャンしようと思っていました。

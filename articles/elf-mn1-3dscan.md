@@ -1,5 +1,5 @@
 ---
-title: "ELF-MN1を3Dスキャンする方法"
+title: "ELF-MN1の立体映像を3Dスキャンする方法"
 emoji: "📱"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["ELFMN1", "空間再現ディスプレイ", "3Dスキャン", "Scaniverse", "Unity"]
